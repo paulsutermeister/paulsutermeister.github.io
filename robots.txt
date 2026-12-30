@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paulsutermeister.github.io/sitemap.xml
